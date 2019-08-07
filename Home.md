@@ -8,6 +8,8 @@ Welcome to the docker-noin wiki!
 
 한인 커뮤니티 - 베를린 리포트 http://berlinreport.com
 
+베를린공대 한인학생회 - http://www.kostub.com/ 많은 행사시 일반인도 환영
+
 한인 과학기술자협회 - 재독과기협 http://vekni.org
 
 영어 커뮤니티 - https://www.toytowngermany.com/
