@@ -1,0 +1,1 @@
+베를린에 1-1 수영강습 원하시는 분은 이 글을 참고하세요. http://berlinreport.com/bbs/board.php?bo_table=event&wr_id=20212&page=2 강추합니다 ^^
