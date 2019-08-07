@@ -7,7 +7,8 @@ Welcome to the docker-noin wiki!
 커뮤니티: 
 
 한인 커뮤니티 - 베를린 리포트 http://berlinreport.com
-한인 과학기술자협회 - 재독과기협 vekni.org
+
+한인 과학기술자협회 - 재독과기협 http://vekni.org
 
 영어 커뮤니티 - https://www.toytowngermany.com/
 
